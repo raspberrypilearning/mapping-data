@@ -40,7 +40,9 @@ dogs_count = dogs['count']
 print(dogs_count)
 ```
 
-  --- feedback --- Klopt! Hiermee wordt het aantal honden afgedrukt. --- /feedback ---
+  --- feedback ---
+Klopt! Hiermee wordt het aantal honden afgedrukt.
+--- /feedback ---
 
 - ( )
 ```python
@@ -49,7 +51,9 @@ dogs_count = dogs['count']
 print(dogs_count)
 ```
 
-  --- feedback --- Niet helemaal! Lijstindexen beginnen bij `0`, niet bij `1`. --- /feedback ---
+  --- feedback ---
+Niet helemaal! Lijstindexen beginnen bij `0`, niet bij `1`.
+--- /feedback ---
 
 - ( )
 ```python
@@ -58,7 +62,9 @@ dogs_count = dogs['count']
 print(dogs_count)
 ```
 
-  --- feedback --- Niet precies, `huisdieren` is een lijst en getallen, (genaamd indexen) genoemd, worden gebruikt om items uit een lijst te selecteren. --- /feedback ---
+  --- feedback ---
+Niet precies, `huisdieren` is een lijst en getallen, (genaamd indexen) genoemd, worden gebruikt om items uit een lijst te selecteren.
+--- /feedback ---
 
 - ( )
 ```python
@@ -67,7 +73,9 @@ dogs_count = dogs['pet']
 print(dogs_count)
 ```
 
-  --- feedback --- Bijna! Dit is de verkeerde sleutel, maar in de juiste dictionary. --- /feedback ---
+  --- feedback ---
+Bijna! Dit is de verkeerde sleutel, maar in de juiste dictionary.
+--- /feedback ---
 
 --- /choices ---
 

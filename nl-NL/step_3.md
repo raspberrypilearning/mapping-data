@@ -67,7 +67,8 @@ line_highlights: 5-12
 ---
 def setup(): # Put code to run once here size(991, 768)   
 load_data('happy.csv')  
-image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image ) --- /code ---
+image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image )
+--- /code ---
 
 --- /task ---
 
@@ -75,7 +76,7 @@ image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y 
 
 **Test:** Voer je programma uit en kijk naar je kaart!
 
----/task---
+--- /task ---
 
 --- task ---
 
@@ -108,7 +109,8 @@ Definieer een functie met de naam `teken_speld`. Deze zou een speld, naar eigen 
 language: python filename: main.py - draw_pin() line_numbers: line_number_start:
 line_highlights:
 ---
-def draw_pin(x, y, colour): # Put code to draw your pin here --- /code ---
+def draw_pin(x, y, colour): # Put code to draw your pin here
+--- /code ---
 
 Terwijl je jouw `teken_speld` functie maakt, roep deze aan om te zien hoe deze op het scherm verschijnt. Je moet de functie `teken_speld` aanroepen vanuit de functie `setup()`.
 
@@ -119,7 +121,8 @@ Je kunt de hieronder weergegeven argumenten gebruiken om een `rode` speld in het
 language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 11
 ---
-def setup(): # Put code to run once here size(991, 768) image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image ) draw_pin(300, 300, Color(255,0,0)) --- /code ---
+def setup(): # Put code to run once here size(991, 768) image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image ) draw_pin(300, 300, Color(255,0,0))
+--- /code ---
 
 [[[parameters]]]
 

@@ -13,7 +13,7 @@ Heb je een idee van het soort weergave dat je wilt maken? Gebruik deze stap om j
 
 --- task ---
 
-Open het [Mapping Data starter project](https://editor.raspberrypi.org/en/projects/mapping-data-starter){:target="_ blank"} project. De code-editor wordt geopend in een ander browsertabblad.
+Open het [Mapping Data starter project](https://editor.raspberrypi.org/nl-NL/projects/mapping-data-starter){:target="_blank"} project. De code-editor wordt geopend in een ander browsertabblad.
 
 Als je een Raspberry Pi-account hebt, kun je op de **Save** knop klikken om een kopie op te slaan in je **Projects**.
 
@@ -185,7 +185,8 @@ line_highlights: 17-20
 # Put code to run when the mouse is pressed here
 def mouse_pressed(): pixel_colour = Color(get(mouse_x, mouse_y)).hex
 
-def load_data(file_name): with open(file_name) as f: for line in f: print(line) --- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: print(line)
+--- /code ---
 
 **Tip:** Je gaat in de komende paar stappen veel data verplaatsen. Het is een goed idee om `print()` te gebruiken. Dit helpt je te begrijpen hoe je data eruit ziet bij elke stap. Het is ook goed voor het opsporen van fouten. Je kunt deze `print` regels later uitschakelen via een comment (met `#`).
 
@@ -239,7 +240,8 @@ zou `['Estland', '1326535', '31', '42', '68']` in `mijn_lijst` plaatsen.
 language: python filename: main.py — load_data() line_numbers: false line_number_start:
 line_highlights: 5-6
 ---
-def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',') --- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',')
+--- /code ---
 
 --- /task ---
 
@@ -293,7 +295,8 @@ Wereldgeluk — `happy.csv`
 language: python filename: main.py — load_data() line_numbers: false line_number_start:
 line_highlights: 7-13
 ---
-def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',') # Change the dictionary to match the data you're using region_dict = { 'region': info[0], 'happiness rank': info[1], 'happiness score': info[2] } print(region_dict) --- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',') # Change the dictionary to match the data you're using region_dict = { 'region': info[0], 'happiness rank': info[1], 'happiness score': info[2] } print(region_dict)
+--- /code ---
 
 --- /task ---
 
@@ -319,7 +322,8 @@ line_highlights: 6
 # !/bin/python3
 from p5 import * from regions import get_region_coords
 
-region_list = [] --- /code ---
+region_list = []
+--- /code ---
 
 Voeg in `laad_data()`al je dictionaries toe aan `regio_lijst` met behulp van `append`. Hiermee kun je in de rest van je programma werken met de gegevens.
 

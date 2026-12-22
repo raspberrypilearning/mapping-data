@@ -163,7 +163,8 @@ line_highlights: 7
 # !/bin/python3
 from p5 import * from regions import get_region_coords from random import randint
 
-region_list = [] colours = {} --- /code ---
+region_list = [] colours = {}
+--- /code ---
 
 --- /task ---
 
@@ -176,7 +177,8 @@ Terwijl de spelden worden geplaatst, kan de `regio` samen met de kleur van de sp
 language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 9
 ---
-def draw_data(): red_value = 255 for region in region_list: region_name = region['region'] # Get the name of the region region_coords = get_region_coords(region_name) # Use the name to get coordinates region_x = region_coords['x'] # Get the x coordinate region_y = region_coords['y'] # Get the y coordinate region_colour = Color(red_value, 100, 0) # Set the pin colour colours[region_colour.hex] = region draw_pin(region_x, region_y, region_colour) red_value -= 1 --- /code ---
+def draw_data(): red_value = 255 for region in region_list: region_name = region['region'] # Get the name of the region region_coords = get_region_coords(region_name) # Use the name to get coordinates region_x = region_coords['x'] # Get the x coordinate region_y = region_coords['y'] # Get the y coordinate region_colour = Color(red_value, 100, 0) # Set the pin colour colours[region_colour.hex] = region draw_pin(region_x, region_y, region_colour) red_value -= 1
+--- /code ---
 
 --- /task ---
 
@@ -193,7 +195,8 @@ In je `muis_geklikt()` functie zoek je de `pixel_kleur` in de `kleuren` dictiona
 language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 4-5
 ---
-def mouse_pressed(): # Put code to run when the mouse is pressed here pixel_colour = Color(get(mouse_x, mouse_y)).hex facts = colours[pixel_colour] print(facts['region']) --- /code ---
+def mouse_pressed(): # Put code to run when the mouse is pressed here pixel_colour = Color(get(mouse_x, mouse_y)).hex facts = colours[pixel_colour] print(facts['region'])
+--- /code ---
 
 --- /task ---
 
@@ -208,7 +211,8 @@ Je kunt controleren of een waarde in een dictionary staat door `in` te gebruiken
 language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 4-8
 ---
-def mouse_pressed(): # Put code to run when the mouse is pressed here pixel_colour = Color(get(mouse_x, mouse_y)).hex if pixel_colour in colours: facts = colours[pixel_colour] print(facts['region']) else: print('Region not detected') --- /code ---
+def mouse_pressed(): # Put code to run when the mouse is pressed here pixel_colour = Color(get(mouse_x, mouse_y)).hex if pixel_colour in colours: facts = colours[pixel_colour] print(facts['region']) else: print('Region not detected')
+--- /code ---
 
 --- /task ---
 
