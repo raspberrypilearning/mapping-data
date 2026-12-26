@@ -34,18 +34,18 @@ def dessine_donnees():
     for region in liste_regions:
         if reponse == 'u' and region['pourcentage urbain'] >= 50.0:
             nom_region = region['region']
-            region_coords = get_region_coords(nom_region)
-            region_x = region_coords['x']
-            region_y = region_coords['y']
+            coords_region = get_region_coords(nom_region)
+            region_x = coords_region['x']
+            region_y = coords_region['y']
             couleur_region = Color(valeur_rouge, 255, 0)
             dessine_epingle(region_x, region_y, couleur_region)
             couleurs[couleur_region.hex] = region
             valeur_rouge -= 1
         elif reponse == 'r' and region['pourcentage urbain'] < 50.0:
             nom_region = region['region']
-            region_coords = get_region_coords(nom_region)
-            region_x = region_coords['x']
-            region_y = region_coords['y']
+            coords_region = get_region_coords(nom_region)
+            region_x = coords_region['x']
+            region_y = coords_region['y']
             couleur_region = Color(valeur_rouge, 255, 0)
             dessine_epingle(region_x, region_y, couleur_region)
             couleurs[couleur_region.hex] = region

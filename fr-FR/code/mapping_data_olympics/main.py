@@ -13,7 +13,7 @@ def charge_donnees(nom_fichier):
             # Modifie le dictionnaire pour qu'il corresponde aux données que tu utilises
             dico_regions = {
                 'nom': info[0],
-                'pays_hote': int(info[1])
+                'pays_hote' : int(info[1])
             }
             #print(dico_regions)
             liste_regions.append(dico_regions)
@@ -38,9 +38,9 @@ def dessine_donnees():
 
     for region in liste_regions:
         nom_region = region['nom']
-        region_coords = get_region_coords(nom_region)
-        region_x = region_coords['x']
-        region_y = region_coords['y']
+        coords_region = get_region_coords(nom_region)
+        region_x = coords_region['x']
+        region_y = coords_region['y']
         pays_hote = region['pays_hote']
         couleur_region = Color(0, 0, valeur_bleu)
         dessine_epingle(region_x, region_y, couleur_region, pays_hote)

@@ -11,15 +11,20 @@ listed: true
 copyedit: true
 last_tested: "2021-03-26"
 steps:
-  - title: Wat ga je maken
-  - title: Kies en laad een dataset
-  - title: Kies een kaart en spelden
+  - 
+    title: Wat ga je maken
+  - 
+    title: Kies en laad een dataset
+  - 
+    title: Kies een kaart en spelden
     completion:
       - engaged
-  - title: Je gegevens markeren
+  - 
+    title: Je gegevens markeren
     completion:
       - internal
-  - title: Snelle quiz
+  - 
+    title: Snelle quiz
     knowledge_quiz:
       path: quiz1
       version: 1
@@ -27,5 +32,9 @@ steps:
       passing_score: 3
     completion:
       - external
-  - title: Verbeter je project
-  - title: Delen
+  - 
+    title: Verbeter je project
+  - 
+    title: Delen
+  - 
+    title: Wat kun je verder nog doen?

@@ -12,27 +12,19 @@ Alex werkt voor een organisatie met kantoren over de hele wereld. Ze moeten vaak
 - ( ) Het zal er beter uitzien
 
 
-  --- feedback ---
-Misschien, maar er kunnen nog steeds prachtige presentaties worden gemaakt op papier of in grafische software.
---- /feedback ---
+  --- feedback --- Misschien, maar er kunnen nog steeds prachtige presentaties worden gemaakt op papier of in grafische software. --- /feedback ---
 
 - ( ) Er zullen geen fouten zijn
 
-  --- feedback ---
-Het is waar dat computerprogramma's precies doen wat hen wordt opgedragen. Maar de programmeur kan nog steeds fouten maken bij het geven van instructies aan het programma. Dat is waar bugs (fouten) vandaan komen!
---- /feedback ---
+  --- feedback --- Het is waar dat computerprogramma's precies doen wat hen wordt opgedragen. Maar de programmeur kan nog steeds fouten maken bij het geven van instructies aan het programma. Dat is waar bugs (fouten) vandaan komen! --- /feedback ---
 
 - (x) Het wijzigen en bijwerken van gegevens zal veel sneller gaan
 
-  --- feedback ---
-Klopt. Omdat de code kan bestaan uit functies met parameters, hoeft Alex alleen de parameters te wijzigen die ze doorgeven om de uitvoer te wijzigen.
---- /feedback ---
+  --- feedback --- Klopt. Omdat de code kan bestaan uit functies met parameters, hoeft Alex alleen de parameters te wijzigen die ze doorgeven om de uitvoer te wijzigen. --- /feedback ---
 
 - ( ) Coderen is de toekomst
 
-  --- feedback ---
-Dat kan waar zijn, maar dat maakt het niet automatisch beter!
---- /feedback ---
+  --- feedback --- Dat kan waar zijn, maar dat maakt het niet automatisch beter! --- /feedback ---
 
 --- /choices ---
 

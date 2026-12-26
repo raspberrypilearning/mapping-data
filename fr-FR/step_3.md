@@ -15,17 +15,12 @@ Ajoute du code dans ta fonction `setup()` pour régler la taille de ton canevas 
 
 --- code ---
 ---
-language: python
-filename: main.py - setup()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 3
 ---
-# Mettre le code à exécuter une fois ici
-def setup():
-    size(991, 768)
-    charge_donnees('happy.csv')  
-    
+# Put code to run once here
+def setup(): size(991, 768) load_data('happy.csv')
+
 
 --- /code ---
 
@@ -50,15 +45,10 @@ Réfléchis à la façon dont tu veux afficher les données que tu as choisies :
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 3
 ---
-def preload():
-    global carte
-    carte = load_image('mercator.jpeg')
+def preload(): global map map = load_image('mercator.jpeg')
 
 --- /code ---
 
@@ -72,24 +62,12 @@ Ajoute du code à ta fonction `setup()` pour dessiner la carte de manière à ce
 
 --- code ---
 ---
-language: python
-filename: main.py - setup()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 5-12
 ---
-def setup():
-    # Mettre le code à exécuter une fois ici
-    size(991, 768)   
-    load_data('happy.csv')  
-    image(
-        carte,  # L'image à dessiner
-        0,  # Le x du coin supérieur gauche
-        0,  # Le y du coin supérieur gauche
-        width,  # La largeur de l'image
-        height  # La hauteur de l'image
-    )
---- /code ---
+def setup(): # Put code to run once here size(991, 768)   
+load_data('happy.csv')  
+image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image ) --- /code ---
 
 --- /task ---
 
@@ -127,15 +105,10 @@ Définis une fonction appelée `dessine_epingle`. Elle devrait dessiner une épi
 
 --- code ---
 ---
-language: python
-filename: main.py - draw_pin()
-line_numbers: 
-line_number_start: 
-line_highlights: 
+language: python filename: main.py - draw_pin() line_numbers: line_number_start:
+line_highlights:
 ---
-def dessine_epingle(x, y, couleur):
-    # Place le code pour dessiner ton épingle ici
---- /code ---
+def draw_pin(x, y, colour): # Put code to draw your pin here --- /code ---
 
 Une fois créée, appelle ta fonction `dessine_epingle` pour voir comment elle apparaît à l'écran. Tu devrais appeler ta fonction `dessine_epingle` depuis la fonction `setup()`.
 
@@ -143,24 +116,10 @@ Tu peux utiliser les arguments montrés ci-dessous pour placer une épingle `rou
 
 --- code ---
 ---
-language: python
-filename: main.py - setup()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 11
 ---
-def setup():
-    # Mettre le code à exécuter une fois ici
-    size(991, 768)
-    image(
-        carte,  # L'image à dessiner
-        0,  # Le x du coin supérieur gauche
-        0,  # Le y du coin supérieur gauche
-        width,  # La largeur de l'image
-        height  # La hauteur de l'image
-    )
-    dessine_epingle(300, 300, Color(255,0,0))
---- /code ---
+def setup(): # Put code to run once here size(991, 768) image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image ) draw_pin(300, 300, Color(255,0,0)) --- /code ---
 
 [[[parameters]]]
 
@@ -213,7 +172,7 @@ rect(0, 250, 400, 150)  # Cette forme aura un bord blanc
 
 --- collapse ---
 ---
-title: Ma carte ne se charge pas
+title : Ma carte ne se charge pas
 ---
 
 Vérifie le nom du fichier très attentivement — rappelle-toi que les lettres majuscules sont différentes des lettres minuscules et que la ponctuation est importante.
@@ -251,7 +210,8 @@ Assure-toi que tu as appelé la fonction `dessine_epingle()` dans ta fonction `d
 language: python
 filename: main.py - draw()
 ---
-    dessine_epingle(width/2, height/2, Color(255,0,0))
+
+    draw_pin(width/2, height/2, Color(255,0,0))
 --- /code ---
 
 De plus, assure-toi que tu appelles `dessine_epingle()` après avoir appelé `image()` pour créer l'arrière-plan. Sinon, tu dessines la carte par-dessus l'épingle !
