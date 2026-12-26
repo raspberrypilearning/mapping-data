@@ -15,17 +15,12 @@ Voeg code toe aan je `setup()` functie om de grootte van je canvas in te stellen
 
 --- code ---
 ---
-language: python
-filename: main.py - setup()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 3
 ---
-# Zet de code om eenmalig uit te voeren hieronder
-def setup():
-    size(991, 768)
-    laad_gegevens('happy.csv')  
-    
+# Put code to run once here
+def setup(): size(991, 768) load_data('happy.csv')
+
 
 --- /code ---
 
@@ -50,15 +45,10 @@ Denk na over hoe je de gegevens die je hebt gekozen wilt weergeven: wat voor kaa
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 3
 ---
-def preload():
-    global kaart
-    kaart = load_image('mercator.jpeg')
+def preload(): global map map = load_image('mercator.jpeg')
 
 --- /code ---
 
@@ -72,24 +62,12 @@ Voeg code toe aan je `setup()` functie om de kaart zo te tekenen dat deze het he
 
 --- code ---
 ---
-language: python
-filename: main.py - setup()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 5-12
 ---
-def setup():
-    # Zet de code om eenmalig uit te voeren hieronder
-    size(991, 768)   
-    laad_gegevens('happy.csv')  
-    image(
-        kaart,  # De afbeelding die wordt getekend
-        0,  # De x van de linkerbovenhoek
-        0,  # De y van de linkerbovenhoek
-        width,  # De breedte van de afbeelding
-        height  # De hoogte van de afbeelding
-    )
---- /code ---
+def setup(): # Put code to run once here size(991, 768)   
+load_data('happy.csv')  
+image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image ) --- /code ---
 
 --- /task ---
 
@@ -97,7 +75,7 @@ def setup():
 
 **Test:** Voer je programma uit en kijk naar je kaart!
 
---- /task ---
+---/task---
 
 --- task ---
 
@@ -127,15 +105,10 @@ Definieer een functie met de naam `teken_speld`. Deze zou een speld, naar eigen 
 
 --- code ---
 ---
-language: python
-filename: main.py - teken_speld()
-line_numbers: 
-line_number_start: 
-line_highlights: 
+language: python filename: main.py - draw_pin() line_numbers: line_number_start:
+line_highlights:
 ---
-def teken_speld(x, y, kleur):
-    # Plaats hier code om je speld te tekenen
---- /code ---
+def draw_pin(x, y, colour): # Put code to draw your pin here --- /code ---
 
 Terwijl je jouw `teken_speld` functie maakt, roep deze aan om te zien hoe deze op het scherm verschijnt. Je moet de functie `teken_speld` aanroepen vanuit de functie `setup()`.
 
@@ -143,24 +116,10 @@ Je kunt de hieronder weergegeven argumenten gebruiken om een `rode` speld in het
 
 --- code ---
 ---
-language: python
-filename: main.py - setup()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 11
 ---
-def setup():
-    # Zet de code om eenmalig uit te voeren hieronder
-    size(991, 768)
-    image(
-        kaart,  # De afbeelding die wordt getekend
-        0,  # De x van de linkerbovenhoek 
-        0,  # De y van de linkerbovenhoek 
-        width,  # De breedte van de afbeelding 
-        height  # De hoogte van de afbeelding 
-    )
-    teken_speld(300, 300, Color(255,0,0))
---- /code ---
+def setup(): # Put code to run once here size(991, 768) image( map,  # The image to draw 0,  # The x of the top-left corner 0,  # The y of the top-left corner width,  # The width of the image height  # The height of the image ) draw_pin(300, 300, Color(255,0,0)) --- /code ---
 
 [[[parameters]]]
 
@@ -222,14 +181,14 @@ Controleer de bestandsnaam zorgvuldig - vergeet niet dat hoofdletters verschille
 
 --- collapse ---
 ---
-title: Mijn kaart heeft het verkeerde formaat
+titel: Mijn kaart heeft het verkeerde formaat
 ---
 
 Controleer de invoer die de breedte en hoogte van de afbeelding bepaalt:
 
 ```python
     image(
-        kaart,  # De afbeelding die wordt getekend
+        map,  # De afbeelding die wordt getekend
         0,  # De x van de linkerbovenhoek
         0,  # De y van de linkerbovenhoek
         width,  # De breedte van de afbeelding
@@ -252,7 +211,7 @@ language: python
 filename: main.py - draw()
 ---
 
-    teken_speld(width/2, height/2, Color(255,0,0))
+    draw_pin(width/2, height/2, Color(255,0,0))
 --- /code ---
 
 Zorg er ook voor dat je `teken_speld()` aanroept nadat je `image()` hebt aangeroepen om de achtergrond te maken. Zo niet, dan teken je de kaart over de speld!
