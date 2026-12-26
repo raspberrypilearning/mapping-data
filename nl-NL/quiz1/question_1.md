@@ -15,18 +15,18 @@ legend: Vraag 1 van 3
 In dit project heb je je gegevens opgeslagen in dictionaries en lijsten, inclusief een lijst met dictionaries. Als je deze lijst met dictionaries had, welke code zou je gebruiken om het aantal honden af te drukken (`print()`)?
 
 ```python
-huisdieren = [
+pets = [
   {
-    'huisdier': 'kat',
-    'aantal': 9
+    'pet': 'cat',
+    'count': 9
   },
   {
-    'huisdier': 'hond',
-    'aantal': 4
+    'pet': 'dog',
+    'count': 4
   },
   {
-    'huisdier': 'konijn',
-    'aantal': 2
+    'pet': 'rabbit',
+    'count': 2
   }
 ]
 ```
@@ -35,9 +35,9 @@ huisdieren = [
 
 - (x)
 ```python
-honden = huisdieren[1]
-hond = honden['aantal']
-print(hond)
+dogs = pets[1]
+dogs_count = dogs['count']
+print(dogs_count)
 ```
 
   --- feedback ---
@@ -46,9 +46,9 @@ Klopt! Hiermee wordt het aantal honden afgedrukt.
 
 - ( )
 ```python
-honden = huisdieren[2]
-hond = honden['aantal']
-print(hond)
+dogs = pets[2]
+dogs_count = dogs['count']
+print(dogs_count)
 ```
 
   --- feedback ---
@@ -57,9 +57,9 @@ Niet helemaal! Lijstindexen beginnen bij `0`, niet bij `1`.
 
 - ( )
 ```python
-honden = huisdieren['dog']
-hond = honden['aantal']
-print(hond)
+dogs = pets['dog']
+dogs_count = dogs['count']
+print(dogs_count)
 ```
 
   --- feedback ---
@@ -68,9 +68,9 @@ Niet precies, `huisdieren` is een lijst en getallen, (genaamd indexen) genoemd, 
 
 - ( )
 ```python
-honden = huisdieren[1]
-hond = honden['huisdier']
-print(hond)
+dogs = pets[1]
+dogs_count = dogs['pet']
+print(dogs_count)
 ```
 
   --- feedback ---

@@ -7,7 +7,7 @@ description:
 meta_title: Python-coderingsprojecten voor kinderen en tieners | Gegevens in kaart brengen
 meta_description: Leer Python met de codeerprojecten van de Raspberry Pi Foundation voor kinderen en tieners. Gebruik Python om een kaart te maken en interessante feiten over de wereld te leren.
 version: 4
-listed: true
+listed: false
 copyedit: true
 last_tested: "2021-03-26"
 steps:
@@ -29,3 +29,4 @@ steps:
       - external
   - title: Verbeter je project
   - title: Delen
+  - title: Wat kun je verder nog doen?

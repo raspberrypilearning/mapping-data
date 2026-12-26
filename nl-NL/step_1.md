@@ -37,20 +37,17 @@ Je gaat enkele ontwerpbesluiten nemen over welke gegevens je wilt laten zien aan
 
 Bekijk deze voorbeeldprojecten om meer ideeën op te doen:
 
-**Ink wereld geluk:**
+**Ink wereld geluk:**:
 <iframe src="https://editor.raspberrypi.org/nl-NL/embed/viewer/ink-world-happiness" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
-</iframe>
-Je kunt het Ink Wereld geluk-project [hier vinden](https://editor.raspberrypi.org/nl-NL/projects/ink-world-happiness){:target="_blank"}
+</iframe> Je kunt het Ink Wereld geluk-project[ hier vinden](https://editor.raspberrypi.org/nl-NL/projects/ink-world-happiness){:target="_blank"}
 
-**Wereldkoolstofgegevens:**
+**Wereldkoolstofgegevens:**:
 <iframe src="https://editor.raspberrypi.org/nl-NL/embed/viewer/world-carbon-data" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
-</iframe>
-Je kunt het Wereld koolstof data project [hier vinden](https://editor.raspberrypi.org/nl-NL/projects/world-carbon-data){:target="_blank"}
+</iframe> Je kunt het Wereld koolstof data project [hier vinden](https://editor.raspberrypi.org/nl-NL/projects/world-carbon-data){:target="_blank"}
 
-**BBP:**
+**BBP:**:
 <iframe src="https://editor.raspberrypi.org/nl-NL/embed/viewer/mapping-data-gdp" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
-</iframe>
-Je kunt het BBP-project [hier vinden](https://editor.raspberrypi.org/nl-NL/projects/mapping-data-gdp){:target="_blank"}
+</iframe> Je kunt het BBP-project [hier vinden](https://editor.raspberrypi.org/nl-NL/projects/mapping-data-gdp){:target="_blank"}
 
 --- /task ---
 
@@ -63,12 +60,9 @@ Je kunt het BBP-project [hier vinden](https://editor.raspberrypi.org/nl-NL/proje
 Je gaat enkele ontwerpbesluiten nemen over welke gegevens je wilt laten zien aan jouw gebruikers, en ook welke stijl van kaart en spelden je zal gebruiken om die gegevens weer te geven.
 
 ![Metingen van geluk in de wereld](images/happiness-tech.png){:width="300px"}
-Je kunt de Wereld geluk meting project hier vinden https://editor.raspberrypi.org/nl-NL/projects/world-happiness-measures
-![Ink world happiness](images/happiness-ink.png){:width="300px"}
-Je kunt het Ink wereld geluk project hier vinden https://editor.raspberrypi.org/nl-NL/projects/ink-world-happiness
-![World carbon data example](images/carbon.png){:width="300px"}
-Je kunt het Wereld CO2 data project hier vinden https://editor.raspberrypi.org/nl-NL/projects/world-carbon-data
-![GDP](images/gdp.png){:width="300px"}
+Je kunt de Wereld geluk meting project hier vinden https://editor.raspberrypi. rg/nl-NL/projects/world-happiness-measures ![Ink world happiness](images/happiness-ink.png){:width="300px"}
+Je kunt het Ink wereld geluk project hier vinden https://editor.raspberrypi. rg/nl-NL/projects/ink-world-happiness ![World carbon data example](images/carbon.png){:width="300px"}
+Je kunt het Wereld CO2 data project hier vinden https://editor.raspberrypi. rg/nl-NL/projects/world-carbon-data ![GDP](images/gdp.png){:width="300px"}
 Je kunt het BBP project hier vinden https://editor.raspberrypi.org/nl-NL/projects/mapping-data-gdp
 
 --- /print-only ---
