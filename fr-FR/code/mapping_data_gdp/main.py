@@ -23,9 +23,9 @@ def dessine_donnees():
     for region in liste_regions:
         nom_region = region['region']  # Récupère le nom de la région
         # Utilise le nom pour obtenir les coordonnées
-        region_coords = get_region_coords(nom_region)
-        region_x = region_coords['x']  # Récupère la coordonnée x
-        region_y = region_coords['y']  # Récupère la coordonnée y
+        coords_region = get_region_coords(nom_region)
+        region_x = coords_region['x']  # Récupère la coordonnée x
+        region_y = coords_region['y']  # Récupère la coordonnée y
         # print(nom_region, region_x, region_y)
         couleur_region = Color(valeur_rouge, 0, 0)  # Définis la couleur de l'épingle
         couleurs[couleur_region.hex] = region

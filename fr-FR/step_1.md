@@ -19,10 +19,9 @@ Exécute cet exemple.
 
 Clique sur les épingles colorées pour imprimer les informations relatives à cette région. Réfléchis au type de données que tu aimerais afficher et à la manière dont tu pourrais concevoir une épingle de forme intéressante pour les afficher sur une carte.
 
-**Mesures du bonheur dans le monde :**
-<iframe src="https://editor.raspberrypi.org/fr-FR/embed/viewer/world-happiness-measures" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
-</iframe>
-Tu peux trouver le projet de mesures du bonheur dans le monde [ici](https://editor.raspberrypi.org/fr-FR/projects/world-happiness-measures){:target="_blank"}
+**World happiness measures**:
+<iframe src="https://editor.raspberrypi.org/en/embed/viewer/world-happiness-measures" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
+</iframe> Tu peux trouver le projet de mesures du bonheur dans le monde [ici](https://editor.raspberrypi.org/en/projects/world-happiness-measures){:target="_blank"}
 
 --- /task ---
 
@@ -38,20 +37,17 @@ Tu vas devoir prendre des décisions concernant les données que tu souhaites mo
 
 Explore ces exemples de projets pour obtenir plus d'idées :
 
-**Cartographie de la mesure du bonheur dans le monde :**
-<iframe src="https://editor.raspberrypi.org/fr-FR/embed/viewer/ink-world-happiness" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
-</iframe>
-Tu peux trouver le projet Cartographie de la mesure du bonheur dans le monde [ici](https://editor.raspberrypi.org/fr-FR/projects/ink-world-happiness){:target="_blank"}
+**Ink world happiness**:
+<iframe src="https://editor.raspberrypi.org/en/embed/viewer/ink-world-happiness" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
+</iframe> Tu peux trouver le projet Cartographie de la mesure du bonheur dans le monde [ici](https://editor.raspberrypi.org/en/projects/ink-world-happiness){:target="_blank"}
 
-**Données mondiales sur le carbone :**
-<iframe src="https://editor.raspberrypi.org/fr-FR/embed/viewer/world-carbon-data" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
-</iframe>
-Tu peux trouver le projet Données mondiales sur le carbone [ici](https://editor.raspberrypi.org/fr-FR/projects/world-carbon-data){:target="_blank"}
+**World carbon data**:
+<iframe src="https://editor.raspberrypi.org/en/embed/viewer/world-carbon-data" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
+</iframe> Tu peux trouver le projet Données mondiales sur le carbone [ici](https://editor.raspberrypi.org/en/projects/world-carbon-data){:target="_blank"}
 
-**PIB :**
-<iframe src="https://editor.raspberrypi.org/fr-FR/embed/viewer/mapping-data-gdp" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
-</iframe>
-Tu peux trouver le projet PIB [ici](https://editor.raspberrypi.org/fr-FR/projects/mapping-data-gdp){:target="_blank"}
+**GDP**:
+<iframe src="https://editor.raspberrypi.org/en/embed/viewer/mapping-data-gdp" width="600" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen>
+</iframe> Tu peux trouver le projet PIB [ici](https://editor.raspberrypi.org/en/projects/mapping-data-gdp){:target="_blank"}
 
 --- /task ---
 
@@ -64,12 +60,9 @@ Tu peux trouver le projet PIB [ici](https://editor.raspberrypi.org/fr-FR/project
 Tu vas devoir prendre des décisions concernant les données que tu souhaites montrer à tes utilisateurs, ainsi que le style de carte et d'épingles que tu utiliseras pour afficher ces données.
 
 ![Mesures du bonheur dans le monde](images/happiness-tech.png){:width="300px"}
-Tu peux trouver le projet Mesures du bonheur dans le monde ici https://editor.raspberrypi.org/fr/projects/world-happiness-measures
-![Cartographie de la mesure du bonheur dans le monde](images/happiness-ink.png){:width="300px"}
-Tu peux trouver le projet Cartographie de la mesure du bonheur dans le monde ici https://editor.raspberrypi.org/fr/projects/ink-world-happiness
-![Données mondiales sur le carbone](images/carbon.png){:width="300px"}
-Tu peux trouver le projet Données mondiales sur le carbone ici https://editor.raspberrypi.org/fr/projects/world-carbon-data
-![PIB](images/gdp.png){:width="300px"}
+Tu peux trouver le projet Mesures du bonheur dans le monde ici https://editor.raspberrypi.org/fr/projects/world-happiness-measures ![Ink world happiness](images/happiness-ink.png){:width="300px"}
+Tu peux trouver le projet Cartographie de la mesure du bonheur dans le monde ici https://editor.raspberrypi.org/fr/projects/ink-world-happiness ![World carbon data example](images/carbon.png){:width="300px"}
+Tu peux trouver le projet Données mondiales sur le carbone ici https://editor.raspberrypi.org/fr/projects/world-carbon-data ![GDP](images/gdp.png){:width="300px"}
 Tu peux trouver le projet PIB ici https://editor.raspberrypi.org/fr/projects/mapping-data-gdp
 
 --- /print-only ---

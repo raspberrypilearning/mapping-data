@@ -1,9 +1,9 @@
 #!/bin/python3
 from p5 import *
-from regions import haal_regio_coordinaten
+from regions import haal_regio_coördinaten
 
 def laad_gegevens(file_name):
-    global regio_lijst
+    wereld regio_lijst
     regio_lijst = []
 
     with open(file_name) as f:
@@ -28,24 +28,24 @@ def teken_speld(x, y, kleur):
 
 
 def teken_gegevens():
-    global kleuren
+    wereld kleuren
     kleuren = {}
     rood_waarde = 255
     for regio in regio_lijst:
         if answer == 'u' and regio['percentage stedelijk'] >= 50.0:
-            regio_naam = regio['regio']
-            regio_coordinaten = haal_regio_coordinaten(regio_naam)
-            regio_x = regio_coordinaten['x']
-            regio_y = regio_coordinaten['y']
+            regio_naam = regio['naam']
+            regio_coördinaten = haal_regio_coördinaten(regio_naam)
+            regio_x = regio_coördinaten['x']
+            regio_y = regio_coördinaten['y']
             regio_kleur = Color(rood_waarde, 255, 0)
             teken_speld(regio_x, regio_y, regio_kleur)
             kleuren[regio_kleur.hex] = regio
             rood_waarde -= 1
         elif answer == 'r' and regio['percentage stedelijk'] < 50.0:
-            regio_naam = regio['regio']
-            regio_coordinaten = haal_regio_coordinaten(regio_naam)
-            regio_x = regio_coordinaten['x']
-            regio_y = regio_coordinaten['y']
+            regio_naam = regio['naam']
+            regio_coördinaten = haal_regio_coördinaten(regio_naam)
+            regio_x = regio_coördinaten['x']
+            regio_y = regio_coördinaten['y']
             regio_kleur = Color(rood_waarde, 255, 0)
             teken_speld(regio_x, regio_y, regio_kleur)
             kleuren[regio_kleur.hex] = regio
@@ -53,14 +53,14 @@ def teken_gegevens():
   
 
 def preload():
-    global kaart
+    wereldkaart
     kaart = load_image('mercator_bw.png')
 
 
 def setup():
     # Zet de code om eenmalig uit te voeren hier onder
     size(991, 768)
-    laad_gegevens('pop.csv')
+    load_data ('pop.csv')
     image(
         kaart, # De afbeelding om te tekenen
         0, # De x van de linkerbovenhoek
@@ -72,7 +72,7 @@ def setup():
     teken_gegevens()
   
   
-def mouse_pressed():
+def muis_ingedrukt():
     # Zet code hier die moet worden uitgevoerd wanneer de muis wordt ingedrukt
     pixel_kleur = Color(get(mouse_x, mouse_y)).hex
 

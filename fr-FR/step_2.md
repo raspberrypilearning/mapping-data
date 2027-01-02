@@ -13,7 +13,7 @@ As-tu une idée du type d'affichage que tu veux créer ? Utilise cette étape po
 
 --- task ---
 
-Ouvre le projet [Projet de démarrage Cartographier des données](https://editor.raspberrypi.org/fr-FR/projects/mapping-data-starter){:target="_blank"}. Le Code Editor s'ouvrira dans un autre onglet du navigateur.
+Ouvre le projet [Projet de démarrage Cartographier des données](https://editor.raspberrypi.org/en/projects/mapping-data-starter){:target="_blank"}. Le Code Editor s'ouvrira dans un autre onglet du navigateur.
 
 Si tu as un compte Raspberry Pi, tu peux cliquer sur le bouton **Enregistrer** pour enregistrer une copie dans tes **Projets**.
 
@@ -71,8 +71,8 @@ Voici un exemple des données de ce fichier :
 
 ```
 Afghanistan,38928346,60,18,25
-Albanie,2877797,105,36,63
-Algérie,43851044,18,29,73
+Albania,2877797,105,36,63
+Algeria,43851044,18,29,73
 ```
 
 --- /collapse ---
@@ -93,8 +93,8 @@ Ces données concernent les émissions de carbone dans le monde. Les chiffres du
 Voici un exemple des données de ce fichier :
 
 ```
-Albanie,4342.011,1.511
-Algérie,130493.653,3.158
+Albania,4342.011,1.511
+Algeria,130493.653,3.158
 Angola,18021.394,0.605
 ```
 
@@ -160,9 +160,9 @@ Ces données proviennent du rapport sur le bonheur dans le monde. Le rapport est
 Voici un exemple des données de ce fichier :
 
 ```
-Norvège,1,7.537000179
-Danemark,2,7.521999836
-Islande,3,7.504000187
+Norway,1,7.537000179
+Denmark,2,7.521999836
+Iceland,3,7.504000187
 ```
 
 --- /collapse ---
@@ -179,21 +179,13 @@ Définis une fonction `charge_donnees()` qui accepte une variable `nom_fichier`.
 
 --- code ---
 ---
-language: python
-filename: main.py — load_data()
-line_numbers: true
-line_number_start: 13
+language: python filename: main.py — load_data() line_numbers: true line_number_start: 13
 line_highlights: 17-20
 ---
-# Place ici le code à exécuter lorsque la souris est cliquée
-def mouse_pressed():
-    couleur_pixel = Color(get(mouse_x, mouse_y)).hex
+# Put code to run when the mouse is pressed here
+def mouse_pressed(): pixel_colour = Color(get(mouse_x, mouse_y)).hex
 
-def charge_donnees(nom_fichier):
-    with open(nom_fichier) as f:
-        for ligne in f:
-            print(ligne)
---- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: print(line) --- /code ---
 
 **Astuce :** Tu vas déplacer beaucoup de données dans les prochaines étapes. C'est une bonne idée de `print()` tout. Cela t'aidera à comprendre à quoi ressemblent tes données à chaque étape. C'est aussi un bon moyen de repérer les bogues. Tu peux mettre le `print()` en commentaire par la suite (avec `#`).
 
@@ -234,28 +226,20 @@ title: Diviser une chaîne de caractères en une liste
 La fonction `split()` divise une chaîne de caractères en une liste. `split(',')` crée un nouvel élément de liste à chaque fois qu'il voit une virgule. Donc,
 
 ```python
-info = 'Estonie,1326535,31,42,68'
-ma_liste = info.split(',')
+info = 'Estonia,1326535,31,42,68'
+my_list = info.split(',')
 ```
 
-mettrait `['Estonie', '1326535', '31', '42', '68']` dans `ma_liste`.
+mettrait `['Estonia', '1326535', '31', '42', '68']` dans `ma_liste`.
 
 --- /collapse ---
 
 --- code ---
 ---
-language: python
-filename: main.py — load_data()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py — load_data() line_numbers: false line_number_start:
 line_highlights: 5-6
 ---
-def charge_donnees(nom_fichier):
-    with open(nom_fichier) as f:
-        for ligne in f:
-            #print(ligne)
-            info = ligne.split(',')
---- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',') --- /code ---
 
 --- /task ---
 
@@ -306,25 +290,10 @@ Niveau de bonheur mondial — `happy.csv`
 
 --- code ---
 ---
-language: python
-filename: main.py — load_data()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py — load_data() line_numbers: false line_number_start:
 line_highlights: 7-13
 ---
-def charge_donnees(nom_fichier):
-    with open(nom_fichier) as f:
-        for ligne in f:
-            #print(ligne)
-            info = ligne.split(',')
-            # Modifie le dictionnaire pour qu'il corresponde aux données que tu utilises
-            dico_regions = {
-                'region': info[0],
-                'rang de bonheur': info[1],
-                'classement du bonheur': info[2]
-            }
-            print(dico_regions)
---- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',') # Change the dictionary to match the data you're using region_dict = { 'region': info[0], 'happiness rank': info[1], 'happiness score': info[2] } print(region_dict) --- /code ---
 
 --- /task ---
 
@@ -344,40 +313,22 @@ Crée une liste vide appelée `liste_regions`.
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 6
 ---
-#!/bin/python3
-from p5 import *
-from regions import get_region_coords
+# !/bin/python3
+from p5 import * from regions import get_region_coords
 
-liste_regions = []
---- /code ---
+region_list = [] --- /code ---
 
 Dans `charge_donnees()`, ajoute chacun de tes dictionnaires à `liste_regions` en utilisant `append`. Cela te permettra de travailler avec les données dans le reste de ton programme.
 
 --- code ---
 ---
-language: python
-filename: main.py - load_data()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - load_data() line_numbers: false line_number_start:
 line_highlights: 11
 ---
-def charge_donnees(nom_fichier):
-    with open(nom_fichier) as f:
-        for ligne in f:
-            info = ligne.split(',')
-            dico_regions = {
-                'region': info[0],
-                'rang de bonheur': info[1],
-                'classement du bonheur': info[2]
-            }
-            #print(dico_regions)
-            liste_regions.append(dico_regions)
+def load_data(file_name): with open(file_name) as f: for line in f: info = line.split(',') region_dict = { 'region': info[0], 'happiness rank': info[1], 'happiness score': info[2] } #print(region_dict) region_list.append(region_dict)
 
 --- /code ---
 
@@ -423,7 +374,7 @@ Vérifie ton appel à `charge_donnees()` pour être sûr que le nom du fichier e
 
 --- collapse ---
 ---
-title: Ma liste info ne contient qu'un seul gros élément
+title : Ma liste info ne contient qu'un seul gros élément
 ---
 
 Vérifie que tu as `','` dans les `()` de `ligne.split()`

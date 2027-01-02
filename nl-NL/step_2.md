@@ -13,7 +13,7 @@ Heb je een idee van het soort weergave dat je wilt maken? Gebruik deze stap om j
 
 --- task ---
 
-Open het [Mapping Data starter project](https://editor.raspberrypi.org/nl-NL/projects/mapping-data-starter){:target="_blank"} project. De code-editor wordt geopend in een ander browsertabblad.
+Open het [Mapping Data starter project](https://editor.raspberrypi.org/en/projects/mapping-data-starter){:target="_ blank"} project. De code-editor wordt geopend in een ander browsertabblad.
 
 Als je een Raspberry Pi-account hebt, kun je op de **Save** knop klikken om een kopie op te slaan in je **Projects**.
 
@@ -71,15 +71,15 @@ Hier is een voorbeeld van de gegevens in dit bestand:
 
 ```
 Afghanistan,38928346,60,18,25
-Albanië,2877797,105,36,63
-Algerije,43851044,18,29,73
+Albania,2877797,105,36,63
+Algeria,43851044,18,29,73
 ```
 
 --- /collapse ---
 
 --- collapse ---
 ---
-title: Koolstof emissies
+title: koolstof emissies
 ---
 
 **Bestandsnaam:** `carbon.csv`
@@ -93,8 +93,8 @@ Deze gegevens gaan over de Co2-uitstoot over de hele wereld. De cijfers in het b
 Hier is een voorbeeld van de gegevens in dit bestand:
 
 ```
-Albanië,4342.011,1.511
-Algerije,130493.653,3.158
+Albania,4342.011,1.511
+Algeria,130493.653,3.158
 Angola,18021.394,0.605
 ```
 
@@ -102,7 +102,7 @@ Angola,18021.394,0.605
 
 --- collapse ---
 ---
-title: Bedreigde soorten
+title: bedreigde soorten
 ---
 
 **Bestandsnaam:** `species.csv`
@@ -160,9 +160,9 @@ Deze gegevens komen uit het World Happiness Report. Het rapport is een onderzoek
 Hier is een voorbeeld van de gegevens in dit bestand:
 
 ```
-Noorwegen,1,7.537000179
-Denemarken,2,7.521999836
-IJsland,3,7.504000187
+Norway,1,7.537000179
+Denmark,2,7.521999836
+Iceland,3,7.504000187
 ```
 
 --- /collapse ---
@@ -179,21 +179,13 @@ Definieer een `laad_data()` functie om een `bestandsnaam` variabele te nemen. La
 
 --- code ---
 ---
-language: python
-filename: main.py laad_gegevens()
-line_numbers: true
-line_number_start: 13
+language: python filename: main.py — load_data() line_numbers: true line_number_start: 13
 line_highlights: 17-20
 ---
-# Zet code hier die moet worden uitgevoerd wanneer de muis wordt ingedrukt
-def mouse_pressed():
-    pixel_kleur = Color(get(mouse_x, mouse_y)).hex
+# Put code to run when the mouse is pressed here
+def mouse_pressed(): pixel_colour = Color(get(mouse_x, mouse_y)).hex
 
-def laad_gegevens(bestand_naam):
-    with open(bestand_naam) as f:
-        for lijn in f:
-            print(lijn)
---- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: print(line) --- /code ---
 
 **Tip:** Je gaat in de komende paar stappen veel data verplaatsen. Het is een goed idee om `print()` te gebruiken. Dit helpt je te begrijpen hoe je data eruit ziet bij elke stap. Het is ook goed voor het opsporen van fouten. Je kunt deze `print` regels later uitschakelen via een comment (met `#`).
 
@@ -207,7 +199,7 @@ Voeg een aanroep toe aan `laad_data()` in je `setup()` functie, je kunt de `pass
  - Wereldbevolking — `pop.csv`
  - Koolstofemissies — `carbon.csv`
  - Bedreigde soorten — `species.csv`
- - Nationale rijkdom — `gdp.csv`
+ - Nationale rijkdom — `bbp.csv`
  - Wereldgeluk — `happy.csv`
 
 --- /task ---
@@ -234,8 +226,8 @@ title: Splits een tekenreeks in een lijst
 De functie `split()` verdeelt een tekenreeks in een lijst. `split(',')` maakt een nieuw lijstitem telkens wanneer het een komma ziet. Dus,
 
 ```python
-info = 'Estland,1326535,31,42,68'
-mijn_lijst = info.split(',')
+info = 'Estonia,1326535,31,42,68'
+my_list = info.split(',')
 ```
 
 zou `['Estland', '1326535', '31', '42', '68']` in `mijn_lijst` plaatsen.
@@ -244,18 +236,10 @@ zou `['Estland', '1326535', '31', '42', '68']` in `mijn_lijst` plaatsen.
 
 --- code ---
 ---
-language: python
-filename: main.py laad_gegevens()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py — load_data() line_numbers: false line_number_start:
 line_highlights: 5-6
 ---
-def laad_gegevens(bestand_naam):
-    with open(bestand_naam) as f:
-        for lijn in f:
-            #print(lijn)
-            info = lijn.split(',')
---- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',') --- /code ---
 
 --- /task ---
 
@@ -306,25 +290,10 @@ Wereldgeluk — `happy.csv`
 
 --- code ---
 ---
-language: python
-filename: main.py laad_gegevens()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py — load_data() line_numbers: false line_number_start:
 line_highlights: 7-13
 ---
-def laad_gegevens(bestand_naam):
-    with open(bestand_naam) as f:
-        for lijn in f:
-            #print(lijn)
-            info = lijn.split(',')
-            # Wijzig de dictionary zodat deze overeenkomt met de gegevens die je gebruikt
-            regio_dict = {
-                'regio': info[0],
-                'ranking geluk': info[1],
-                'geluksscore': info[2]
-            }
-            print(regio_dict)
---- /code ---
+def load_data(file_name): with open(file_name) as f: for line in f: #print(line) info = line.split(',') # Change the dictionary to match the data you're using region_dict = { 'region': info[0], 'happiness rank': info[1], 'happiness score': info[2] } print(region_dict) --- /code ---
 
 --- /task ---
 
@@ -344,40 +313,22 @@ Maak een lege lijst genaamd `regio_lijst`.
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 6
 ---
-#!/bin/python3
-from p5 import *
-from regions import haal_regio_coordinaten
+# !/bin/python3
+from p5 import * from regions import get_region_coords
 
-regio_lijst = []
---- /code ---
+region_list = [] --- /code ---
 
 Voeg in `laad_data()`al je dictionaries toe aan `regio_lijst` met behulp van `append`. Hiermee kun je in de rest van je programma werken met de gegevens.
 
 --- code ---
 ---
-language: python
-filename: main.py - laad_gegevens()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - load_data() line_numbers: false line_number_start:
 line_highlights: 11
 ---
-def laad_gegevens(bestand_naam):
-    with open(bestand_naam) as f:
-        for lijn in f:
-            info = lijn.split(',')
-            regio_dict = {
-                'regio': info[0],
-                'ranking geluk': info[1],
-                'geluksscore': info[2]
-            }
-            #print(regio_dict)
-            regio_lijst.append(regio_dict)
+def load_data(file_name): with open(file_name) as f: for line in f: info = line.split(',') region_dict = { 'region': info[0], 'happiness rank': info[1], 'happiness score': info[2] } #print(region_dict) region_list.append(region_dict)
 
 --- /code ---
 

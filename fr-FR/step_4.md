@@ -24,13 +24,7 @@ Elle devrait parcourir ta liste de régions `liste_regions` et imprimer une lign
 language: python
 filename: main.py — draw_data()
 ---
-def dessine_donnees():
-    for region in liste_regions:
-        nom_region = region['region'] # Obtenir le nom de la région
-        region_coords = get_region_coords(nom_region) # Utilise le nom pour obtenir les coordonnées
-        region_x = region_coords['x'] # Récupère la coordonnée x
-        region_y = region_coords['y'] # Récupère la coordonnée y
-        print(nom_region, region_x, region_y)
+def draw_data(): for region in region_list: region_name = region['region'] # Get the name of the region region_coords = get_region_coords(region_name) # Use the name to get coordinates region_x = region_coords['x'] # Get the x coordinate region_y = region_coords['y'] # Get the y coordinate print(region_name, region_x, region_y)
 
 --- /code ---
 
@@ -42,25 +36,11 @@ Dans ta fonction `setup()` commente ton code `dessine_epingle()` et à la place 
 
 --- code ---
 ---
-language: python
-filename: main.py - setup()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py - setup() line_numbers: false line_number_start:
 line_highlights: 12-13
 ---
-def setup():
-    # Mettre le code à exécuter une fois ici
-    size(991, 768)
-    image(
-        carte, # L'image à dessiner
-        0, # Le x du coin supérieur gauche
-        0, # Le y du coin supérieur gauche
-        width, # La largeur de l'image
-        height # La hauteur de l'image
-    )
-    # dessine_epingle(300, 300, Color(255,0,0))
-    dessine_donnees()
-  
+def setup(): # Put code to run once here size(991, 768) image( map, # The image to draw 0, # The x of the top-left corner 0, # The y of the top-left corner width, # The width of the image height # The height of the image ) # draw_pin(300, 300, Color(255,0,0)) draw_data()
+
 --- /code ---
 
 --- /task ---
@@ -71,21 +51,10 @@ Au lieu d'imprimer le nom de la région et ses coordonnées, tu peux utiliser ta
 
 --- code ---
 ---
-language: python
-filename: main.py — draw_data()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py — draw_data() line_numbers: false line_number_start:
 line_highlights: 7-9
 ---
-def dessine_donnees():
-    for region in liste_regions:
-        nom_region = region['region'] # Obtenir le nom de la région
-        region_coords = get_region_coords(nom_region) # Utilise le nom pour obtenir les coordonnées
-        region_x = region_coords['x'] # Récupère la coordonnée x
-        region_y = region_coords['y'] # Récupère la coordonnée y
-        #print(nom_region, region_x, region_y)
-        couleur_region = Color(255, 0, 0) # Définir la couleur de l'épingle
-        dessine_epingle(region_x, region_y, couleur_region) # Dessiner l'épingle
+def draw_data(): for region in region_list: region_name = region['region'] # Get the name of the region region_coords = get_region_coords(region_name) # Use the name to get coordinates region_x = region_coords['x'] # Get the x coordinate region_y = region_coords['y'] # Get the y coordinate #print(region_name, region_x, region_y) region_colour = Color(255, 0, 0) # Set the pin colour draw_pin(region_x, region_y, region_colour) # Draw the pin
 
 --- /code ---
 
@@ -103,7 +72,7 @@ Ensuite, tu dois ajouter du code pour permettre aux utilisateurs de cliquer sur 
 
 --- task ---
 
-**Choisis :** Chaque épingle a besoin d'une couleur unique. Mais il existe de nombreuses façons différentes de le faire. Voici quelques suggestions, mais tu peux créer les tiennes.
+**Choisis:** Chaque épingle a besoin d'une couleur unique. Mais il existe de nombreuses façons différentes de le faire. Voici quelques suggestions, mais tu peux créer les tiennes.
 
 --- collapse ---
 ---
@@ -113,23 +82,19 @@ Cet exemple modifie la valeur du rouge à chaque fois que le code place une épi
 
 --- code ---
 ---
-language: python
-filename: main.py — draw_data()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py — draw_data() line_numbers: false line_number_start:
 line_highlights: 2, 9, 11
 ---
-def dessine_donnees():
-    valeur_rouge = 255 # Définir une valeur de départ pour le rouge
+def draw_data(): red_value = 255 # Set a starting value for red
 
-    for region in liste_regions:
-        nom_region = region['nom']
-        region_coords = get_region_coords(nom_region)
+    for region in region_list:
+        region_name = region['name']
+        region_coords = get_region_coords(region_name)
         region_x = region_coords['x']
         region_y = region_coords['y']
-        couleur_region = Color(valeur_rouge, 0, 0) # Utilise la valeur rouge dans la couleur
-        dessine_epingle(region_x, region_y, couleur_region)
-        valeur_rouge -= 1 # Change la valeur du rouge
+        region_colour = Color(red_value, 0, 0) # Use the red value in the colour
+        draw_pin(region_x, region_y, region_colour)
+        red_value -= 1 # Change the red value
 
 --- /code ---
 
@@ -137,32 +102,16 @@ def dessine_donnees():
 
 --- collapse ---
 ---
-title: Modifier la valeur de plusieurs couleurs
+title : Modifier la valeur de plusieurs couleurs
 ---
 Cet exemple modifie les valeurs du rouge, du vert et du bleu à chaque fois que le code place une épingle :
 
 --- code ---
 ---
-language: python
-filename: main.py — draw_data()
-line_numbers: false
-line_number_start: 
+language: python filename: main.py — draw_data() line_numbers: false line_number_start:
 line_highlights: 2-4, 10, 12-14
 ---
-def dessine_donnees():
-    valeur_rouge = 255 # Définir une valeur de départ pour le rouge
-    valeur_bleu = 0
-    valeur_vert = 255
-    for region in liste_regions:
-        nom_region = region['region']
-        region_coords = get_region_coords(nom_region)
-        region_x = region_coords['x']
-        region_y = region_coords['y']
-        couleur_region = Color(valeur_rouge, valeur_vert, valeur_bleu) # Utiliser toutes les couleurs
-        dessine_epingle(region_x, region_y, couleur_region)
-        valeur_rouge -= 1 # Change la valeur du rouge
-        valeur_vert += 1 # Change la valeur du vert
-        valeur_bleu -= 1 # Change la valeur du bleu
+def draw_data(): red_value = 255 # Set a starting value for red blue_value = 0 green_value = 255 for region in region_list: region_name = region['region'] region_coords = get_region_coords(region_name) region_x = region_coords['x'] region_y = region_coords['y'] region_colour = Color(red_value, green_value, blue_value) # Use all the colours draw_pin(region_x, region_y, region_colour) red_value -= 1 # Change the red value green_value += 1 # Change the green value blue_value -= 1 # Change the blue value
 
 --- /code ---
 
@@ -181,22 +130,12 @@ Tu peux alors choisir une couleur aléatoire pour les couleurs de tes régions�
 
 --- code ---
 ---
-language: python
-filename: main.py — draw_data()
-line_numbers: false
-line_number_start:
+language: python filename: main.py — draw_data() line_numbers: false line_number_start:
 line_highlights: 1, 9
 ---
 from random import randint
 
-def dessine_donnees():
-    for region in liste_regions:
-        nom_region = region['nom']
-        region_coords = get_region_coords(nom_region)
-        region_x = region_coords['x']
-        region_y = region_coords['y']
-        couleur_region = Color(randint(0,255), randint(0,255), randint(0,255)) # Sélectionne une couleur aléatoire
-        dessine_epingle(region_x, region_y, couleur_region)
+def draw_data(): for region in region_list: region_name = region['name'] region_coords = get_region_coords(region_name) region_x = region_coords['x'] region_y = region_coords['y'] region_colour = Color(randint(0,255), randint(0,255), randint(0,255)) # Select a random colour draw_pin(region_x, region_y, region_colour)
 
 --- /code ---
 
@@ -218,20 +157,13 @@ Pour utiliser la couleur de l'épingle pour rechercher les informations, tu dois
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 7
 ---
-#!/bin/python3
-from p5 import *
-from regions import get_region_coords
-from random import randint
+# !/bin/python3
+from p5 import * from regions import get_region_coords from random import randint
 
-liste_regions = []
-couleurs = {}
---- /code ---
+region_list = [] colours = {} --- /code ---
 
 --- /task ---
 
@@ -241,24 +173,10 @@ Au fur et à mesure que les épingles sont placées, la `region` peut être stoc
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 9
 ---
-def dessine_donnees():
-    valeur_rouge = 255
-    for region in liste_regions:
-        nom_region = region['region'] # Obtenir le nom de la région
-        region_coords = get_region_coords(nom_region) # Utilise le nom pour obtenir les coordonnées
-        region_x = region_coords['x'] # Récupère la coordonnée x
-        region_y = region_coords['y'] # Récupère la coordonnée y
-        couleur_region = Color(valeur_rouge, 100, 0) # Définir la couleur de l'épingle
-        couleurs[couleur_region.hex] = region
-        dessine_epingle(region_x, region_y, couleur_region)
-        valeur_rouge -= 1
---- /code ---
+def draw_data(): red_value = 255 for region in region_list: region_name = region['region'] # Get the name of the region region_coords = get_region_coords(region_name) # Use the name to get coordinates region_x = region_coords['x'] # Get the x coordinate region_y = region_coords['y'] # Get the y coordinate region_colour = Color(red_value, 100, 0) # Set the pin colour colours[region_colour.hex] = region draw_pin(region_x, region_y, region_colour) red_value -= 1 --- /code ---
 
 --- /task ---
 
@@ -272,18 +190,10 @@ Dans ta fonction `mouse_pressed()`, recherche la `couleur_pixel` dans le diction
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 4-5
 ---
-def mouse_pressed():
-    # Place ici le code à exécuter lorsque la souris est cliquée
-    couleur_pixel = Color(get(mouse_x, mouse_y)).hex
-    faits = couleurs[couleur_pixel]
-    print(faits['region'])
---- /code ---
+def mouse_pressed(): # Put code to run when the mouse is pressed here pixel_colour = Color(get(mouse_x, mouse_y)).hex facts = colours[pixel_colour] print(facts['region']) --- /code ---
 
 --- /task ---
 
@@ -295,21 +205,10 @@ Tu peux vérifier si une valeur est dans un dictionnaire en utilisant `in`:
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 4-8
 ---
-def mouse_pressed():
-    # Place ici le code à exécuter lorsque la souris est cliquée
-    couleur_pixel = Color(get(mouse_x, mouse_y)).hex
-    if couleur_pixel in couleurs:
-        faits = couleurs[couleur_pixel]
-        print(faits['region'])
-    else:
-        print('Région non détectée')
---- /code ---
+def mouse_pressed(): # Put code to run when the mouse is pressed here pixel_colour = Color(get(mouse_x, mouse_y)).hex if pixel_colour in colours: facts = colours[pixel_colour] print(facts['region']) else: print('Region not detected') --- /code ---
 
 --- /task ---
 
@@ -325,23 +224,10 @@ Tu peux afficher d'autres faits sur la région sur laquelle tu as cliqué en ajo
 
 --- code ---
 ---
-language: python
-filename: main.py
-line_numbers: false
-line_number_start: 
+language: python filename: main.py line_numbers: false line_number_start:
 line_highlights: 7-8
 ---
-def mouse_pressed():
-    # Place ici le code à exécuter lorsque la souris est cliquée
-    couleur_pixel = Color(get(mouse_x, mouse_y)).hex
-    if couleur_pixel in couleurs:
-        faits = couleurs[couleur_pixel]
-        print(faits['region'])
-        print(faits['score_bonheur'])  # Ton premier fait de données
-        print(faits['classement_bonheur'])  # Ton deuxième fait de données
-    else:
-        print('Région non détectée')
---- /code ---
+def mouse_pressed(): # Put code to run when the mouse is pressed here pixel_colour = Color(get(mouse_x, mouse_y)).hex if pixel_colour in colours: facts = colours[pixel_colour] print(facts['region']) print(facts['happiness_rank'])  # Your first data fact print(facts['happiness_score'])  # Your second data fact else: print('Region not detected') s--- /code ---
 
 --- /task ---
 
